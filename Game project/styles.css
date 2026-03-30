@@ -1,0 +1,101 @@
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+h1{
+    text-align: center;
+    color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+    font-size: 2rem;
+}
+.cont{
+    display: none;
+}
+.hd2{
+    display: none; 
+}
+.container{
+    width: 50%;
+    height: 62vh;
+    border: 1px solid grey;
+    margin: 1rem auto;
+    text-align: center;
+    position: relative;
+    padding: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container>h1{
+    color: black;
+}
+.level{
+    position: absolute;
+    left: 10%;
+    top: 10%;
+    font-weight: 800;
+    color: green;
+}
+.gpa{
+    position: absolute;
+    right: 10%;
+    top: 5%;
+    font-weight: 800;
+    color: red;
+}
+form{
+    margin: 2rem;
+}
+label{
+    visibility: hidden;
+}
+.random, .submit, .reset, .restart, .level2, .purchase {
+    padding: .5rem 1rem;
+    background-color: navy;
+    color: white;
+    border-radius: 15px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.input{
+    padding: .8rem;
+    margin-top: 1rem;
+    visibility: hidden;
+}
+.purchase{
+   visibility: hidden;  
+   position: absolute;
+    top: 70%;
+    left: 40%;
+   
+}
+.submit{
+   visibility: hidden;  
+}
+.level2{
+    position: absolute;
+    top: 25%;
+    left: 40%;
+   visibility: hidden;  
+}
+.restart{
+    visibility: hidden;
+}
+.reset{
+    visibility: hidden;
+}
+/* .pee{
+    width: 50%;
+    border-radius: 5px;
+    position: absolute;
+    left: 23%;
+    height: 20%;
+    border: 1px solid grey;
+    visibility: hidden;
+} */
+.chances{
+    font-weight: 800;
+}

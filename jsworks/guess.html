@@ -1,0 +1,71 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guess Game</title>
+</head>
+<body>
+  <h1>Guess the Number Game</h1>
+  <p>Try to guess the random number!</p>
+  
+  <div id="randomNumberDisplay"></div>
+  <input type="number" id="guessInput" placeholder="Enter your guess">
+  <button id="submitButton" disabled>Submit</button>
+  
+  <p id="resultMessage"></p>
+
+  <script>
+    let randomNumberInterval;
+    let isGameStarted = false;
+    let randomNumber;
+
+    const randomNumberDisplay = document.getElementById("randomNumberDisplay");
+    const guessInput = document.getElementById("guessInput");
+    const submitButton = document.getElementById("submitButton");
+    const resultMessage = document.getElementById("resultMessage");
+
+    function startGeneratingRandomNumber() {
+      randomNumberInterval = setInterval(() => {
+        randomNumber = generateRandomNumber();
+        randomNumberDisplay.innerHTML = "Random Number: " + randomNumber;
+      }, 100); // Change the interval time (in milliseconds) as desired
+    }
+
+    function stopGeneratingRandomNumber() {
+      clearInterval(randomNumberInterval);
+      randomNumberDisplay.innerHTML = "";
+    }
+
+    guessInput.addEventListener("input", () => {
+      if (!isGameStarted) {
+        startGeneratingRandomNumber();
+        isGameStarted = true;
+        submitButton.disabled = false;
+      }
+    });
+
+    submitButton.addEventListener("click", () => {
+      const userGuess = parseInt(guessInput.value);
+
+      if (isNaN(userGuess)) {
+        resultMessage.innerHTML = "Please enter a valid number.";
+      } else {
+        stopGeneratingRandomNumber();
+
+        if (userGuess === randomNumber) {
+          resultMessage.innerHTML = "Congratulations! You guessed the correct number!";
+        } else {
+          resultMessage.innerHTML = "Try again later. The correct number was " + randomNumber + ".";
+        }
+
+        submitButton.disabled = '';
+      }
+    });
+
+    function generateRandomNumber() {
+      return Math.floor(Math.random() * 100) + 1; // Generate a random number between 1 and 100
+    }
+  </script>
+</body>
+</html> -->

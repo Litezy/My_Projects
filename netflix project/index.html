@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix home page</title>
+    <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/768px.css">
+    <link rel="stylesheet" href="./css/1200px.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="hd-top">
+            <img src="./assets/images/netflix.png" alt="">
+            <a href="" class="btn btn-rounded">Sign-in</a>
+        </div>
+        <div class="hd-ontainer">
+            <div class="hd-contents">
+                <h1>Unlimited movies, TV shows, and more</h1>
+                <p class="watching">Watch anywhere. Cancel anytime.</p>
+                <p class="watching">Ready to watch? Enter your email to create or restart your membership</p>
+            </div>
+            <div class="email">
+                <form method="post" action="mrlite402@gmail.com">
+                    <input class="input1" type="email" placeholder="Email address" value="" required><br><br>
+                    <button type="submit" class="btn-xl">
+                        Get started <i class="fa fa-chevron-right fa-fw"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+    <hr>
+    <section class="sec">
+        <div class="sec1">
+            <h1>Enjoy on your TV</h1>
+            <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+        </div>
+        <div class="sec2">
+            <img src="./assets/images/netfliximg.jpg" alt="">
+        </div>
+    </section>
+    <hr>
+    <section class="dload">
+        <div class="dload1">
+            <h1>Download tour shows to watch offline</h1>
+            <p>Save your favorites easily and always have something to watch.</p>
+        </div>
+        <div class="dload2">
+            <img src="./assets/images/2nd image.jpg" alt="">
+        </div>
+    </section>
+    <hr>
+    <section class="wtc">
+        <div class="watch">
+        <h1>Watch everywhere</h1>
+        <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+        </div>
+        <div class="watch-img">
+            <img class="second-gif" src="./assets/images/mobile (3).png" alt="">
+        </div>
+    </section>
+    <hr>
+    <section class="kids">
+        <div class="profile">
+            <h1>Create profile for kids</h1>
+            <p>Send kids on adventures with their favorite characters in a space made just for them—free with your
+                membership.</p>
+        </div>
+        <div class="profile-img">
+            <img src="./assets/images/img2.png" alt="">
+        </div>
+    </section>
+    <hr>
+    <section class="FQS">
+        <h1>Frequently asked questions</h1>
+
+
+        <div onclick="openAns('ans-1')" id="que" class="ques1">
+            <p>What is Netflix?</p>
+            <i class="fa fa-plus fa-fw"></i>
+        </div>
+        <div id="ans-1" class="answers">
+            <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime,
+                documentaries, and more on thousands of internet-connected devices.</p>
+            <p>You can watch as much as you want, whenever you want without a single commercial – all for one low
+                monthly price. There's always something new to discover and new TV shows and movies are added every
+                week!</p>
+        </div>
+
+        <div onclick="openAns('ans-2')" class="ques1 que">
+            <p>How much does Netflix cost?</p>
+            <i class="fa fa-plus fa-fw"></i>
+        </div>
+        <div id="ans-2" class="answers">
+            <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed
+                monthly fee. Plans range from ₦1,200 to ₦4,400 a month. No extra costs, no contracts.</p>
+        </div>
+
+        <div onclick="openAns('answ-3')" class="ques1 que">
+            <p>Where can i watch?</p>
+            <i class="fa fa-plus fa-fw"></i>
+        </div>
+        <div id="answ-3" class="answers">
+            <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com
+                from your personal computer or on any internet-connected device that offers the Netflix app, including
+                smart TVs, smartphones, tablets, streaming media players and game consoles.</p>
+            <p>You can also download your favorite shows with the iOS, Android, or Windows 10 app. Use downloads to
+                watch while you're on the go and without an internet connection. Take Netflix with you anywher</p>
+        </div>
+
+        <div onclick="openAns('answ-4')" class="ques1 que">
+            <p>How do i cancel?</p>
+            <i class="fa fa-plus fa-fw"></i>
+        </div>
+        <div id="answ-4" class="answers">
+            <p>Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account
+                online in two clicks. There are no cancellation fees – start or stop your account anytime</p>
+        </div>
+
+        <div onclick="openAns('answ-5')" class="ques1 que">
+            <p>What can i watch on Netflix?</p>
+            <i class="fa fa-plus fa-fw"></i>
+        </div>
+        <div id="answ-5" class="answers">
+            <p>Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix
+                originals, and more. Watch as much as you want, anytime you want.</p>
+        </div>
+
+        <div onclick="openAns('answ-6')" class="ques1 que">
+            <p>Is Netflix good for kids?</p>
+            <i class="fa fa-plus fa-fw"></i>
+        </div>
+        <div id="answ-6" class="answers">
+            <p>The Netflix Kids experience is included in your membership to give parents control while kids enjoy
+                family-friendly TV shows and movies in their own space.
+            </p>
+            <p>Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of
+                content kids can watch and block specific titles you don’t want kids to see.</p>
+        </div>
+    </section>
+
+
+
+    <section class="ready">
+        <p>Ready to watch? Enter your email to create or restart your membership</p>
+    </section>
+    <div class="email" id="mail">
+        <form method="post" action="mrlite402@gmail.com">
+            <input type="email" placeholder="Email address" value="" required><br><br>
+            <button type="submit" class="btn-xl">
+                Get started <i class="fa fa-chevron-right fa-fw"></i>
+            </button>
+        </form>
+    </div>
+    </div>
+    <hr>
+    <footer class="footer">
+        <div class="foothd">
+            <a href="#">Questions? Contact us</a>
+        </div>
+        <div class="footbody">
+            <ul>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Help center</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Account</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Media center</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Investor relations</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Jobs</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">ways to watch</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">terms of use</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">privacy</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">cookie preferences</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">coporate information</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Speedy test</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">legal Notices</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Only on netflix</a></li>
+            </ul>
+        </div>
+
+        
+        <div class="nig">
+            Netflix Nigeria.
+        </div>
+        <div class="litezy">
+            <p>Coded by Litezy.</p>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

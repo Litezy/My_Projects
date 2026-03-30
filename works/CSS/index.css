@@ -1,0 +1,175 @@
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+}
+/* HEAD ELEMENTS */
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: plum;
+      
+}
+.head1{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3rem;
+    cursor: pointer;  
+    width: 50%;
+    padding: 0 7px;
+    color: rgb(10, 32, 80);;
+}
+.head2{
+    width: 50%;
+    background-color: rgb(10, 32, 80);
+    padding: 20px;
+    position: relative;
+}
+
+
+.head1>.head1-c:hover{
+    transform: scale(1.03);
+}
+
+   
+
+.head2>.head2-c{
+   display: flex;
+   align-items: center;
+   justify-content: end;
+   gap: 3rem;
+   position: relative;
+}
+.head2>.head2-c::before{
+    content: '';
+    position: absolute;
+    border-width: 2.3rem;
+    border-style: solid;
+    border-color: plum rgb(10, 32, 80) rgb(10, 32, 80) plum;
+    left: -1.3rem;
+    top: -1.3rem;
+}
+.head2-c>a{
+    transition: all 400ms ease-in-out;
+    color: aliceblue;
+}
+.head2-c>a:hover{
+    color: plum;
+    transform: scale(1.3);
+    
+}
+/* LOGO */
+.logo{
+width: 7rem;
+}
+
+/* HEADER */
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header1{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.map{
+    color: plum;
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 3rem !important;
+    font-style: italic;
+}
+.beauty{
+    color: rgb(10, 32, 80); 
+}
+.header2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0 20px;
+    text-transform: capitalize;
+    font-size: 1.3rem;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+.header2>a{
+    padding: 10px;
+    border-radius: 10px;
+}
+.header2>a:hover{
+    background-color: plum;
+    color: white;
+    transition: all 600ms ease-in-out;
+}
+.banner{
+    height: 90vh;
+    width: 100%;
+    position: relative;
+    padding: 4rem;
+}
+.banner>div>img{
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+   top: 0;
+   left: 0;
+   filter: brightness(50%);   
+}
+.bannertitle{
+    z-index: 1;
+    text-align: center;
+    font-size: 3rem;
+    color: plum;
+    text-transform: capitalize;
+    padding-top: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    
+}
+.bannertitle>span{
+    color: #e92264ef;
+}
+.logins{
+   padding-top: 6.5rem;
+   display: flex;
+   align-items: center;
+  justify-content: center;
+    
+}
+
+.logins>a{
+    padding: 1.3rem;
+    color: whitesmoke;
+    border-radius: 50px;
+    margin: 0 2rem 0 2rem;
+    font-size: 1.8rem; 
+    background-color:rgb(139, 31, 139);
+    transition: all 500ms ease-in-out;
+}
+
+.logins>a:hover{
+    background-color: plum;
+    color: antiquewhite;
+    transform: scale(1.2);
+    
+}
+.buttons:hover{
+    transform: scale(1.3);
+}

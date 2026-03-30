@@ -1,0 +1,175 @@
+
+
+/* Media Querries  */
+
+@media screen and (max-width: 768px) {
+    .image img {
+        margin-left: 3rem;
+    } 
+    .a-links{
+        display:none;
+    }
+    .bars{
+        display:flex;
+        margin-right: 4rem;
+        font-size: 1.9rem;
+        color:#20262d;
+
+    }
+    .circle{
+        left: 9%;
+    }
+    div>i{
+        left: 13%;
+    }
+
+    /* Heads  */
+    .header{
+        left: 9%;
+    }
+    .spar{
+        left: 9%;
+    }
+    .texthead>h1{
+        font-size: 2.4rem;
+    }
+
+    /* Brands  */
+    .brands{
+        display: flex;
+        flex-wrap: wrap;
+        
+    }
+    .brands>a{
+       width: 25%;
+    }
+    /* Solutions  */
+    .sol-circle{
+        width: 65px;
+        height: 65px;
+        left: 28%;
+        bottom: 52%;
+    }
+    .sol>h1{
+        font-size: 1.9rem;
+    }
+    .sol>p{
+        padding: 0 9rem;
+        font-size: 1rem;
+    }
+
+
+    /* Easy  */
+    .easy{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+       text-align: center;
+        
+    }
+    .title{
+       width: 60%;
+       margin-left:5.5rem; 
+       text-align: center;
+    }
+    .title>p{
+        text-align: center;
+        font-size: 1rem;
+    }
+    
+
+    /* Landik  */
+    .lan-circle{
+        left: 18%;
+        bottom: 57%;
+    }
+    .lan>h1{
+        font-size: 2rem;
+        margin: 0 3rem;
+    }
+    .lan>p{
+        margin:1.6rem 4rem 0 4rem;
+    }
+
+
+    /* Features  */
+    .feat{
+        display: block;
+        align-items: center;
+    }
+    .feat-img{
+        width: 80%;
+        margin: auto; 
+    }
+    .write-ups{
+        width: 80%;
+        margin: auto;
+    }
+
+    /* Getting started  */
+    .get-started>a>img{
+        width: 90vh;
+        object-fit: cover;
+        margin: 3rem 4.5rem;
+        height: 65vh;
+    }
+    .get-landik{
+        text-align: center;
+        width: 80%;
+        text-align: center;
+        position: absolute;
+        top: 12%;
+        left: 9%;
+    }
+    .get-landik>h1{
+        margin: 3rem 5rem 1rem 5rem;
+        font-size: 2.4rem;
+    }
+    .get-started{
+        width: 90%;
+        height: 20%;
+        margin:3rem;
+    }
+    .get-landik>p{
+        margin: 1rem 3rem;
+    }
+    .gif{
+        margin: 0rem 0 2rem 0;
+    }
+    .gee{
+       top: 114.3%; 
+       left: 46.7%;
+       width: 73px;
+       height: 73px;
+    }
+
+
+  /* Testimonials  */
+    .testimonial{
+      display: flex;
+      flex-direction: column;
+    }
+    .tests {
+        order: 1;
+    }
+    .test1{
+        order: 2;
+    }
+    .testimonial>.tests{
+        width: 70%;
+    }
+     .testimonial>div>a>img{
+        width: 70%;
+        height:1%;
+        margin: auto 5rem;
+        
+       
+    }
+} 
+
+
+    
+
+
+    
+    

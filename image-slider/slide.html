@@ -1,0 +1,200 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        position: relative;
+    }
+.container{
+    width: 70%;
+    margin: 1rem auto;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 1rem;
+    position: relative;
+}
+.hd{
+    width: 100%;
+    height: 100vh;
+    background-color: yellow;
+    position: absolute;
+    padding-bottom: 1rem;
+    z-index: 1;
+    clip-path: circle(0 at 0 50%);
+}
+.hd h2{
+    font-size: 2rem;
+}
+.hd p{
+    font-size: 1.5rem;
+}
+.hd>img{
+    width: 80%;
+    margin: 1rem auto;
+    z-index: 1;
+    border-radius: 5px;
+    
+}
+.nav{
+    z-index: 2;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    bottom: -1700%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.container>.hd.active{
+    clip-path: circle(150% at 3% 0);
+    transition: 1.5s;
+    transition-property:clip-path ;
+}
+.container>.nav .btn.active{
+    background-color: rgba(48, 190, 155, 0.719);
+}
+.nav>.btn{
+    /* width: 12px; */
+    /* height: 12px; */
+    border-radius: 50%;
+    margin: 10px;
+    cursor: pointer;
+    /* background-color: black; */
+}
+.info{
+    position: absolute;
+    top: 2%;
+    font-size: 1rem;
+    z-index: 2;
+    left: 37%;
+    color: white;
+}
+.container>.blue{
+    background-color: blue;
+}
+.container>.red{
+    background-color: red;
+}
+.container>.green{
+    background-color: green;
+}
+.container>.black{
+    background-color: purple;
+    
+}
+.container>.orang{
+    background-color: orange;
+}
+.container>.blue{
+    background-color: blue;
+}
+
+</style>
+<body>
+    <div class="container">
+    <div class="hd active">
+        <div class="info">
+            <h2>background one</h2>
+        </div> -->
+        <!-- <img src="./better-days.png" alt=""> -->
+    <!-- </div>
+    <div class="hd blue">
+        <div class="info">
+            <h2>background Two</h2> -->
+        <!-- </div> -->
+        <!-- <img src="./Oblivion.png" alt=""> -->
+    <!-- </div>
+    <div class="hd red">
+        <div class="info">
+            <h2>background Three</h2> -->
+        <!-- </div> -->
+        <!-- <img src="./Goddess-x.png" alt=""> -->
+    <!-- </div> -->
+    <!-- <div class="hd green">
+        <div class="info">
+            <h2>background four</h2>
+        </div> -->
+        <!-- <img src="./Goddess-x.png" alt=""> -->
+    <!-- </div>
+    <div class="hd black">
+        <div class="info">
+            <h2>background five</h2>
+        </div> -->
+        <!-- <img src="./Goddess-x.png" alt=""> -->
+    <!-- </div>
+    <div class="hd orange">
+        <div class="info">
+            <h2>background six</h2> -->
+        <!-- </div> -->
+        <!-- <img src="./Goddess-x.png" alt=""> -->
+    <!-- </div>
+    <div class="nav">
+        <div class="btn active">prev</div>
+        <div class="btn">next</div>
+        <div class="btn"></div>
+        <div class="btn"></div>
+        <div class="btn"></div>
+        <div class="btn"></div>
+    </div>
+</div>
+<script src="./img.js"></script>
+</body>
+</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="carousel">
+            <div class="slider">
+                <section>
+                    <h1>section 1</h1>
+                    <img src="./assets/images/color1.jpg" alt="">
+                </section>
+                <section>
+                    <h1>section 2</h1>
+                    <img src="./assets/images/color2.jpg" alt="">
+                </section>
+                <section>
+                    <h1>section 3</h1>
+                    <img src="./assets/images/color3.jpg" alt="">
+                </section>
+                <section>
+                    <h1>section 4</h1>
+                    <img src="./assets/images/color4.jpg" alt="">
+                </section>
+                
+            </div>
+            <div class="nav">
+                <span id="left" class="arrow left"><i class="fa fa-chevron-left fa-fw"></i>
+                </span>
+                <span id="right" class="arrow right"><i class="fa fa-chevron-right fa-fw"></i>
+                </span>
+                <ul>
+                    <li class="active"></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+                
+            </div>
+           
+        </div>
+        <h1 class="time">time</h1>  
+    </div>
+
+
+
+    <script src="./img.js"></script>
+</body>
+</html>

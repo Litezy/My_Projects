@@ -1,0 +1,8 @@
+.tr-first td{
+    font-weight: 600;
+    font-size: 2rem;
+    text-align: center;
+}
+.tr-sec td:not(:first-child){
+ text-align: center;
+}

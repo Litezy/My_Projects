@@ -1,0 +1,72 @@
+body{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    overflow: hidden hidden;
+    background: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+}
+.container{
+    width: 80%;
+    background-color: white;
+    border: 1px solid grey;
+    border-radius: 10px;
+    margin: 2rem auto;
+    height: 50vh;
+    padding: 2rem;
+
+}
+form {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+ 
+}
+.input{
+    width: 50%;
+    height: 3rem;
+    border-radius: 5px;
+    margin-top: -.8rem;
+    border: 1px solid grey;
+    padding:0 1rem;
+}
+.email{
+    width: 50%;
+    height: 3rem;
+    border-radius: 5px;
+    margin-top: -.8rem;
+    border: 1px solid grey;
+    padding:0 1rem;
+}
+button{
+   width: 8rem;
+   height: 3rem;
+   font-size: 1.5rem;
+   text-transform: capitalize;
+   position: absolute;
+   bottom: 0%;
+   right: 10%;
+   border-radius: 5px;
+   color: midnightblue;
+   cursor: not-allowed;
+}
+::placeholder{
+    /* padding-left: 1rem; */
+    text-transform: capitalize;
+}
+.contain{
+    width: 35%;
+    height: 30vh;
+    background: rgba(29, 29, 70, 0.836);
+    position: absolute;
+    border-radius: 5px;
+    right: 10%;
+    top: 10%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    padding: 1rem 0;
+    visibility: hidden;
+    text-align: center;
+}

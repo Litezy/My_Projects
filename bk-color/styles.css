@@ -1,0 +1,104 @@
+.container{
+    width: 100%;
+    margin: 1rem auto;
+    height: 50vh;
+    position: relative;
+    /* border: 1px solid crimson; */
+}
+.carousel{
+    width: 80%;
+    overflow: hidden;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+    height: 100%;
+}
+.slider{
+    display: flex;
+    width: 500%;
+    margin: 0 auto;
+    height: 100%;
+    /* transform: translate(-60%); */
+}
+.slider>.img1{
+    width: 50%;
+    height: 50vh;
+    background-color: aqua;
+    margin: 1rem;
+    text-align: center;
+}
+
+.slider>.img2{
+    width: 50%;
+    height: 50vh;
+    background-color: black;
+    margin: 1rem;
+    color: white;
+    text-align: center;
+
+}
+.slider>.img3{
+    width: 50%;
+    height: 50vh;
+    background-color: red;
+    margin: 1rem;
+    text-align: center;
+
+}
+.slider>.img4{
+    width: 50%;
+    height: 50vh;
+    background-color: orange;
+    margin: 1rem;
+    text-align: center;
+
+}
+.slider>.img5{
+    width: 50%;
+    height: 50vh;
+    background-color: green;
+    margin: 1rem;
+    text-align: center;
+
+}
+
+.prev{
+    position: absolute;
+    top: 30%;
+    padding: 1rem;
+    font-size: 1rem;
+    background-color: navy;
+    border-radius: 10px;
+    color: white;
+    left: 2%;
+}
+.next{
+    position: absolute;
+    top: 30%;
+    padding: 1rem;
+    font-size: 1rem;
+    background-color: navy;
+    border-radius: 10px;
+    color: white;
+    right: 2%;
+}
+.btn{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid black;
+}
+.nav>.btn.active{
+    background-color: crimson;
+}
+.nav{
+    position: absolute;
+    left: 52%;
+    display: flex;
+    bottom: 40%;
+    /* justify-content: center; */
+    gap: 1rem;
+    transform: translate(-50%);
+    
+}
